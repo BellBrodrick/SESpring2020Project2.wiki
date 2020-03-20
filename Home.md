@@ -1,9 +1,17 @@
 ## State of System:
+Currently our system is fully operational. Our UI has been fixed, so it looks presentable. Our database communicates well 
 
 ## List of classes:
 ### Address:
 Holds the data for a person's address. Street Address, city, state, and zip code.
+### Name:
+Holds the additional information needed for a contact: First name, last name, phone number, and email.
 ### Address Entry:
-Holds the data for a single data entry, first name last name, address, telephone and email
+Holds the data for a single data entry: an instance of the Name class and an instance of the address class.
 ### AddressBook:
 Holds the data for a a list of address entries. Functions for adding and removing entries to/from the list and database. 
+### AddressBookAplication:
+Runs the program. This class contains our GUI, and calls the relevant functions when a user uses the various buttons.
+
+## Design:
+Original:
