@@ -20,7 +20,7 @@ Original:
 
 Final:
 
-![](https://media.discordapp.net/attachments/674312657729486888/690638551544758384/t4v3st43s.PNG?width=388&height=468)
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Project2GUIFinal.png)
 
 UML:
 
