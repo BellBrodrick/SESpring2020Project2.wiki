@@ -25,3 +25,20 @@ Final:
 UML:
 
 ![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Project2%20UML.png)
+
+## Working:
+Instance 1:
+
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(57).png)
+
+Instance 2:
+
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(58).png)
+
+Instance 3:
+
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(59).png)
+
+Instance 4:
+
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(61).png)
