@@ -20,7 +20,7 @@ Original:
 
 Final:
 
-![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Project2GUIFinal.png)
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(60).png)
 
 UML:
 
