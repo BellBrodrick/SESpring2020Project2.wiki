@@ -16,7 +16,7 @@ Runs the program. This class contains our GUI, and calls the relevant functions 
 ## Design:
 Original:
 
-![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Project2GUI.png)
+![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Project2GUIFinal.png)
 
 Final:
 
