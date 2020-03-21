@@ -21,6 +21,11 @@ Runs the program. This class contains our GUI, and calls the relevant functions 
 + Scrum Board:
 ```
 check our Zenhub page
+```diff
+-Code Documentation:
+```
+http://borg.csueastbay.edu/~grewe/CS401/Projects/Proj2.htm
+
 
 ```diff
 -Design:
