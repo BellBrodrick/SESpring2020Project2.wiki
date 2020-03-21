@@ -41,22 +41,22 @@ UML:
 - Working
 ```
 ```diff
-- Instance 1:
++ Instance 1:
 ```
 
 ![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(57).png)
 ```diff
-- Instance 2:
++ Instance 2:
 ```
 
 ![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(58).png)
 ```diff
-- Instance 3:
++ Instance 3:
 ```
 
 ![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(59).png)
 ```diff
-- Instance 4:
++ Instance 4:
 ```
 
 ![](https://github.com/TBrodrick/SESpring2020Project2/blob/master/Screenshot%20(61).png)
