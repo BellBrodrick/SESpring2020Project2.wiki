@@ -24,7 +24,7 @@ check our Zenhub page
 ```diff
 -Code Documentation:
 ```
-http://borg.csueastbay.edu/~grewe/CS401/Projects/Proj2.htm
+https://github.com/TBrodrick/SESpring2020Project2/tree/master/Project%202%20JavaDoc
 
 
 ```diff
